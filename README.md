@@ -646,7 +646,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## Credits
 
-Created by [Dan Sasser](https://dansasser.me) as part of the [SIM-ONE Framework](https://github.com/dansasser/SIM-ONE) - governance-first AI architecture.
+Created by [Dan Sasser](https://dansasser.blog) as part of the [SIM-ONE Framework](https://github.com/dansasser/SIM-ONE) - governance-first AI architecture.
 
 **Related Projects:**
 - [ollama-prompt](https://github.com/dansasser/ollama-prompt) - Command-line tool using llm-filesystem-tools
